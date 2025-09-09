@@ -1,0 +1,221 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+}
+
+/* Header */
+header {
+  background: #fff;
+  padding: 15px 20px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav :hover{
+    cursor: pointer;
+    border: 2px 4pc solid;
+    border-radius: 23px;
+    background-color: rgb(255, 153, 0);
+    padding: 15px;
+    width: 18px;
+    transition: 0.3s;
+}
+
+header h1 {
+  color: #f57c00;
+  font-size: 22px;
+
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  padding-left: 20px;
+}
+
+/* Hero Section */
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background: #fff;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.hero .big-news {
+  position: relative;
+}
+
+.hero .big-news h2 {
+  margin-top: 10px;
+  font-size: 20px;
+  color: #222;
+}
+
+.side-news {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.side-news article {
+  display: flex;
+  gap: 10px;
+  background: #fafafa;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.side-news img {
+  width: 180px;
+  border-radius: 6px;
+}
+
+.side-news h3 {
+  font-size: 14px;
+  margin: 0;
+  color: #333;
+}
+
+/* Categories Section */
+.categories {
+  padding: 20px;
+  background: #fff;
+  margin-top: 10px;
+}
+
+.categories h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.categories .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.categories .card {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.categories .card:hover {
+  background: #f57c00;
+  transform: scale(1.05);
+}
+
+.grid :hover{
+    cursor: pointer;
+    border: 2px 4pc solid;
+    border-radius: 23px;
+    background: rgb(255, 153, 0);
+    transition: 0.3s;
+}
+/* Newsletter Section */
+.newsletter {
+  background: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 20px;
+  border-top: 2px solid #eee;
+}
+
+.newsletter h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.newsletter p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  background: #f57c00;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter button:hover {
+  background: #e66900;
+}
+
+/* Category/Search Section */
+.category {
+  background: #f5efea;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.category h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1px;
+  display: fill;
+  justify-content: space-between;
+}
+
+.news-grid article {
+  background: #fafafa;
+  border-radius: 60px;
+  overflow: show;
+  transition: 0.3s;
+}
+
+.news-grid article:hover {
+  transform: scale(1.03);
+}
+
+.news-grid img {
+  width: 200px;
+  height: 120px;
+  display: fill
+}
+
+.news-grid h3 {
+  padding: 10px;
+  font-size: 14px;
+  color: #222;
+}
